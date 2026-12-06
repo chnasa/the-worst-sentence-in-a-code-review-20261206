@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
 """The Worst Sentence in a Code Review — make.fun entry.
 
-Writes the tournament-winning one-liner (v07, 176 chars) to
+Writes the revised one-liner (v07r2-b, 197 chars) to
 /output/entry.txt. Deterministic: no random, no wall clock, no network,
 no input besides this file. The entry text is a single sentence, one
-line, 176 UTF-8 characters.
+line, 197 UTF-8 characters.
 """
 
 from pathlib import Path
 
 ENTRY = (
-    "You force-pushed over my 6 approved comments, rebased 41 commits "
-    "into one called stuff, and now git blame says I wrote the bug, so "
-    "the worst line in this review is my own name."
+    "Line 143 names a variable definitelyNotAPassword, assigns it the "
+    "production database password, and it has been sitting in this diff "
+    "for 11 days, so I am writing this comment from the incident call."
 )
 
 
